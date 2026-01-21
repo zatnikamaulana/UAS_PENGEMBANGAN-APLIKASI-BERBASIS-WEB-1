@@ -1,0 +1,148 @@
+DEBUG - 2026-01-21 04:47:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-21 04:47:50 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in F:\PROJECT-GITHUB\SistemBengkel\system\Database\MySQLi\Connection.php:202
+Stack trace:
+#0 F:\PROJECT-GITHUB\SistemBengkel\system\Database\MySQLi\Connection.php(202): mysqli->real_connect('localhost', 'root', '', 'bengkel_profile', 3306, '', 0)
+#1 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 F:\PROJECT-GITHUB\SistemBengkel\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 F:\PROJECT-GITHUB\SistemBengkel\system\BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 F:\PROJECT-GITHUB\SistemBengkel\app\Controllers\AuthController.php(24): CodeIgniter\BaseModel->first()
+#7 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(933): App\Controllers\AuthController->process()
+#8 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#9 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 F:\PROJECT-GITHUB\SistemBengkel\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 F:\PROJECT-GITHUB\SistemBengkel\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 F:\PROJECT-GITHUB\SistemBengkel\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 F:\PROJECT-GITHUB\SistemBengkel\system\rewrite.php(44): require_once('F:\\PROJECT-GITH...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in F:\PROJECT-GITHUB\SistemBengkel\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 F:\PROJECT-GITHUB\SistemBengkel\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 F:\PROJECT-GITHUB\SistemBengkel\system\BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 F:\PROJECT-GITHUB\SistemBengkel\app\Controllers\AuthController.php(24): CodeIgniter\BaseModel->first()
+#6 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(933): App\Controllers\AuthController->process()
+#7 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 F:\PROJECT-GITHUB\SistemBengkel\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 F:\PROJECT-GITHUB\SistemBengkel\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 F:\PROJECT-GITHUB\SistemBengkel\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 F:\PROJECT-GITHUB\SistemBengkel\system\rewrite.php(44): require_once('F:\\PROJECT-GITH...')
+#13 {main}
+CRITICAL - 2026-01-21 04:47:50 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: login]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+AND `status` = :status:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\AuthController.php(24): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuthController->process()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('F:\\PROJECT-GITHUB\\SistemBengkel\\public\\index.php')
+ERROR - 2026-01-21 04:49:30 --> Error connecting to the database: ErrorException: mysqli::real_connect(): Error while reading greeting packet. PID=17712 in F:\PROJECT-GITHUB\SistemBengkel\system\Database\MySQLi\Connection.php:202
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'mysqli::real_co...', 'F:\\PROJECT-GITH...', 202)
+#1 F:\PROJECT-GITHUB\SistemBengkel\system\Database\MySQLi\Connection.php(202): mysqli->real_connect('localhost', 'root', '', 'bengkel_profile', 3306, '', 0)
+#2 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#3 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#4 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#5 F:\PROJECT-GITHUB\SistemBengkel\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#6 F:\PROJECT-GITHUB\SistemBengkel\system\BaseModel.php(715): CodeIgniter\Model->doFirst()
+#7 F:\PROJECT-GITHUB\SistemBengkel\app\Controllers\AuthController.php(24): CodeIgniter\BaseModel->first()
+#8 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(933): App\Controllers\AuthController->process()
+#9 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#10 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 F:\PROJECT-GITHUB\SistemBengkel\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 F:\PROJECT-GITHUB\SistemBengkel\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 F:\PROJECT-GITHUB\SistemBengkel\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 F:\PROJECT-GITHUB\SistemBengkel\system\rewrite.php(44): require_once('F:\\PROJECT-GITH...')
+#15 {main}
+
+Next mysqli_sql_exception: MySQL server has gone away in F:\PROJECT-GITHUB\SistemBengkel\system\Database\MySQLi\Connection.php:202
+Stack trace:
+#0 F:\PROJECT-GITHUB\SistemBengkel\system\Database\MySQLi\Connection.php(202): mysqli->real_connect('localhost', 'root', '', 'bengkel_profile', 3306, '', 0)
+#1 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 F:\PROJECT-GITHUB\SistemBengkel\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 F:\PROJECT-GITHUB\SistemBengkel\system\BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 F:\PROJECT-GITHUB\SistemBengkel\app\Controllers\AuthController.php(24): CodeIgniter\BaseModel->first()
+#7 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(933): App\Controllers\AuthController->process()
+#8 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#9 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 F:\PROJECT-GITHUB\SistemBengkel\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 F:\PROJECT-GITHUB\SistemBengkel\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 F:\PROJECT-GITHUB\SistemBengkel\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 F:\PROJECT-GITHUB\SistemBengkel\system\rewrite.php(44): require_once('F:\\PROJECT-GITH...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away in F:\PROJECT-GITHUB\SistemBengkel\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 F:\PROJECT-GITHUB\SistemBengkel\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 F:\PROJECT-GITHUB\SistemBengkel\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 F:\PROJECT-GITHUB\SistemBengkel\system\BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 F:\PROJECT-GITHUB\SistemBengkel\app\Controllers\AuthController.php(24): CodeIgniter\BaseModel->first()
+#6 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(933): App\Controllers\AuthController->process()
+#7 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 F:\PROJECT-GITHUB\SistemBengkel\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 F:\PROJECT-GITHUB\SistemBengkel\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 F:\PROJECT-GITHUB\SistemBengkel\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 F:\PROJECT-GITHUB\SistemBengkel\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 F:\PROJECT-GITHUB\SistemBengkel\system\rewrite.php(44): require_once('F:\\PROJECT-GITH...')
+#13 {main}
+CRITICAL - 2026-01-21 04:49:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: MySQL server has gone away
+[Method: POST, Route: login]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+AND `status` = :status:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\AuthController.php(24): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuthController->process()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('F:\\PROJECT-GITHUB\\SistemBengkel\\public\\index.php')
+CRITICAL - 2026-01-21 08:36:25 --> ErrorException: Undefined variable $jasa
+[Method: GET, Route: /]
+in APPPATH\Views\User\v_home.php on line 229.
+ 1 APPPATH\Views\User\v_home.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $jasa', 'F:\\PROJECT-GITHUB\\SistemBengkel\\app\\Views\\User\\v_home.php', 229)
+ 2 SYSTEMPATH\View\View.php(226): include('F:\\PROJECT-GITHUB\\SistemBengkel\\app\\Views\\User\\v_home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('User/v_home', [], true)
+ 5 APPPATH\Controllers\User\Home.php(15): view('User/v_home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('F:\\PROJECT-GITHUB\\SistemBengkel\\public\\index.php')
+DEBUG - 2026-01-21 08:58:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-21 08:58:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-21 09:03:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-21 09:03:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-21 09:24:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
